@@ -1,0 +1,16 @@
+{
+    "patient": [
+        {
+            "name": "harry",
+            "age": 1,
+            "patient_id": "0"
+        },
+        {
+            "name": "harry",
+            "age": 21,
+            "patient_id": "12"
+        }
+    ],
+    "doctor": [],
+    "appointments": []
+}
